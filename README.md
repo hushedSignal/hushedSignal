@@ -139,7 +139,7 @@ Programming & Data
 I'm always interested in connecting with cybersecurity professionals, GRC practitioners and people working in information security.
 
 - 💼 [LinkedIn](https://www.linkedin.com/in/hushedsignal/)
-- 📧 [Email](mailto:YOUR_EMAIL_ADDRESS)
+- 📧 [Email](mailto:contact.hushedsignal@gmail.com)
 
 ---
 
