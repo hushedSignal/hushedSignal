@@ -4,9 +4,9 @@ CYBERSECURITY | GOVERNANCE | RISK | COMPLIANCE
 
 Building secure systems through structured risk management.
 
-""GitHub" (https://img.shields.io/badge/GitHub-hushedSignal-7C3AED?style=for-the-badge&logo=github&logoColor=white)" (https://github.com/hushedSignal)
-""Focus" (https://img.shields.io/badge/Focus-GRC-7C3AED?style=for-the-badge)" (https://github.com/hushedSignal)
-""Location" (https://img.shields.io/badge/Location-Portugal-7C3AED?style=for-the-badge)" (https://github.com/hushedSignal)
+[![GitHub](https://img.shields.io/badge/GitHub-hushedSignal-7C3AED?style=for-the-badge&logo=github&logoColor=white)](https://github.com/hushedSignal)
+[![Focus](https://img.shields.io/badge/Focus-GRC-7C3AED?style=for-the-badge)](https://github.com/hushedSignal)
+[![Location](https://img.shields.io/badge/Location-Portugal-7C3AED?style=for-the-badge)](https://github.com/hushedSignal)
 
 </div>---
 
@@ -28,11 +28,13 @@ Currently developing hands-on portfolio projects using open-source GRC platforms
 
 Actively developing practical cybersecurity skills through hands-on labs, guided learning paths and investigation challenges.
 
-<div align="center">""Hack The Box" (https://img.shields.io/badge/Hack_The_Box-Hands--on_Labs-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black)" (YOUR_HTB_PROFILE_URL)
+<div align="center">
+  
+[![HackTheBox](https://img.shields.io/badge/Hack_The_Box-Hands--on_Labs-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black)](YOUR_HTB_PROFILE_URL)
 
-""TryHackMe" (https://img.shields.io/badge/TryHackMe-Security_Learning-C11111?style=for-the-badge&logo=tryhackme&logoColor=white)" (YOUR_TRYHACKME_PROFILE_URL)
+[![TryHackMe](https://img.shields.io/badge/TryHackMe-Security_Learning-C11111?style=for-the-badge&logo=tryhackme&logoColor=white)](YOUR_TRYHACKME_PROFILE_URL)
 
-""KC7 Cyber" (https://img.shields.io/badge/KC7_Cyber-Threat_Investigation-7C3AED?style=for-the-badge)" (YOUR_KC7_PROFILE_URL)
+[![KC7 Cyber](https://img.shields.io/badge/KC7_Cyber-Threat_Investigation-7C3AED?style=for-the-badge)](YOUR_KC7_PROFILE_URL)
 
 </div>Areas of practice:
 
@@ -81,18 +83,18 @@ More details coming soon.
 
 GRC & Security Management
 
-"ISO 27001" (https://img.shields.io/badge/ISO_27001-7C3AED?style=flat-square)
-"ISO 27005" (https://img.shields.io/badge/ISO_27005-7C3AED?style=flat-square)
-"NIS2" (https://img.shields.io/badge/NIS2-7C3AED?style=flat-square)
-"DORA" (https://img.shields.io/badge/DORA-7C3AED?style=flat-square)
-"GDPR" (https://img.shields.io/badge/GDPR-7C3AED?style=flat-square)
+![ISO 27001](https://img.shields.io/badge/ISO_27001-7C3AED?style=flat-square)
+![ISO 27005](https://img.shields.io/badge/ISO_27005-7C3AED?style=flat-square)
+![NIS2](https://img.shields.io/badge/NIS2-7C3AED?style=flat-square)
+![DORA](https://img.shields.io/badge/DORA-7C3AED?style=flat-square)
+![GDPR](https://img.shields.io/badge/GDPR-7C3AED?style=flat-square)
 
 Tools & Platforms
 
-"CISO Assistant" (https://img.shields.io/badge/CISO_Assistant-181717?style=flat-square)
-"SimpleRisk" (https://img.shields.io/badge/SimpleRisk-181717?style=flat-square)
-"Linux" (https://img.shields.io/badge/Linux-181717?style=flat-square&logo=linux&logoColor=white)
-"Git" (https://img.shields.io/badge/Git-181717?style=flat-square&logo=git&logoColor=white)
+![CISO Assistant](https://img.shields.io/badge/CISO_Assistant-181717?style=flat-square)
+![SimpleRisk](https://img.shields.io/badge/SimpleRisk-181717?style=flat-square)
+![Linux](https://img.shields.io/badge/Linux-181717?style=flat-square&logo=linux&logoColor=white)
+![Git](https://img.shields.io/badge/Git-181717?style=flat-square&logo=git&logoColor=white)
 
 Programming & Technical
 
@@ -126,18 +128,18 @@ Programming & Data
 
 🌐 Languages
 
-Language| Proficiency
-Portuguese| Native
-English| C1
-Spanish| C2
+|Language| Proficiency|
+|----|----|
+|Portuguese| Native|
+|English| C1|
+|Spanish| C2|
 
 📬 Let's Connect
 
 I'm always interested in connecting with cybersecurity professionals, GRC practitioners and people working in information security.
 
-- 💼 "LinkedIn" (YOUR_LINKEDIN_URL)
-- 📧 "Email" (mailto:YOUR_EMAIL_ADDRESS)
-- 🐙 "GitHub" (https://github.com/hushedSignal)
+- 💼 [LinkedIn](https://www.linkedin.com/in/hushedsignal/)
+- 📧 [Email](mailto:YOUR_EMAIL_ADDRESS)
 
 ---
 
