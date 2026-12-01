@@ -1,6 +1,8 @@
-<div align="center">António Rodrigues
+<div align="center">
+  <img src="Assets/banner.png" width="100%" alt="António Rodrigues - Cybersecurity GRC"/>
+</div>
 
-CYBERSECURITY | GOVERNANCE | RISK | COMPLIANCE
+<div align="center">
 
 Building secure systems through structured risk management.
 
@@ -12,7 +14,7 @@ Building secure systems through structured risk management.
 
 👋 About Me
 
-I'm a Cybersecurity student focused on Governance, Risk & Compliance (GRC), with particular interest in information security management, risk assessment and regulatory compliance.
+I'm António Rodrigues, a Cybersecurity student focused on Governance, Risk & Compliance (GRC), with particular interest in information security management, risk assessment and regulatory compliance.
 
 I enjoy approaching cybersecurity from a structured and analytical perspective, combining technical knowledge with governance frameworks and practical risk management.
 
@@ -30,11 +32,9 @@ Actively developing practical cybersecurity skills through hands-on labs, guided
 
 <div align="center">
   
-[![HackTheBox](https://img.shields.io/badge/Hack_The_Box-Hands--on_Labs-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black)](YOUR_HTB_PROFILE_URL)
+[![KC7 Cyber](https://img.shields.io/badge/KC7_Cyber-Threat_Investigation-7C3AED?style=for-the-badge)](https://kc7cyber.com/profile/4fa8f672)
 
-[![TryHackMe](https://img.shields.io/badge/TryHackMe-Security_Learning-C11111?style=for-the-badge&logo=tryhackme&logoColor=white)](YOUR_TRYHACKME_PROFILE_URL)
-
-[![KC7 Cyber](https://img.shields.io/badge/KC7_Cyber-Threat_Investigation-7C3AED?style=for-the-badge)](YOUR_KC7_PROFILE_URL)
+[![HackTheBox](https://img.shields.io/badge/Hack_The_Box-Hands--on_Labs-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black)](https://profile.hackthebox.com/profile/019f1991-3576-72fd-bd38-2cbaa7113ac4?utm_medium=copy_url)
 
 </div>Areas of practice:
 
